@@ -6,6 +6,14 @@ Voos que vão entrar no teu setor.
 
 ![ETWR List](images/etwr-list.png)
 
+## Instalar e usar, em resumo
+
+1. Descarrega [`ETWR-List-Setup.exe`](download/ETWR-List-Setup.exe?raw=true), fecha o EuroScope e abre o instalador. Escolhe a pasta **Plugins** do pacote da tua vACC.
+2. Abre o EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **ETWR-List.dll**. Na mesma janela, passa os teus ecrãs para a lista **Allowed to draw on types**.
+3. A janela aparece no radar. Escreve `.LFRETWR` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
+
+## Introdução
+
 ### O que é
 
 A **ETWR List** junta os voos que vão entrar no teu setor, com a hora e o nível a que entram.
