@@ -2,13 +2,15 @@
 
 Flights that are going to enter your sector.
 
-**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/ETWR-List-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/ETWR-List/releases/latest) · [Manual in PDF](manual/ETWR-List-Manual-EN.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/ETWR-List/total?label=downloads)
 
 ![ETWR List](images/etwr-list.png)
 
 ## Install and use, in short
 
-1. Download [`ETWR-List-Quick.exe`](download/ETWR-List-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+1. Download [`ETWR-List-Quick.exe`](https://github.com/pmlgdfp/ETWR-List/releases/latest/download/ETWR-List-Quick.exe), close EuroScope and double-click it. It installs everything by itself.
 2. Open EuroScope: it is already on.
 3. The window appears on the radar. Type `.LFRETWR` and press <kbd>Enter</kbd> to close it or open it again.
 
@@ -33,14 +35,14 @@ The **ETWR List** gathers the flights that will enter your sector, with the time
 
 ### What there is to download
 
-Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+Everything is on the project page, in [Releases](https://github.com/pmlgdfp/ETWR-List/releases/latest). Choose **one** of these files:
 
 | File | What it is for |
 |---|---|
-| [`ETWR-List-Quick.exe`](download/ETWR-List-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
-| [`ETWR-List-Setup.exe`](download/ETWR-List-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
-| [`ETWR-List.zip`](download/ETWR-List.zip?raw=true) | The plug-in, this manual and the licences, to copy by hand. |
-| [`ETWR-List.dll`](download/ETWR-List.dll?raw=true) | Only the plug-in. |
+| [`ETWR-List-Quick.exe`](https://github.com/pmlgdfp/ETWR-List/releases/latest/download/ETWR-List-Quick.exe) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
+| [`ETWR-List-Setup.exe`](https://github.com/pmlgdfp/ETWR-List/releases/latest/download/ETWR-List-Setup.exe) | Normal. Installer where you choose the folder. |
+| [`ETWR-List.zip`](https://github.com/pmlgdfp/ETWR-List/releases/latest/download/ETWR-List.zip) | The plug-in, this manual and the licences, to copy by hand. |
+| [`ETWR-List.dll`](https://github.com/pmlgdfp/ETWR-List/releases/latest/download/ETWR-List.dll) | Only the plug-in. |
 
 ### The quick way
 

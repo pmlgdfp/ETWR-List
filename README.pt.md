@@ -2,13 +2,15 @@
 
 Voos que vão entrar no teu setor.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/ETWR-List-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/ETWR-List/releases/latest) · [Manual em PDF](manual/ETWR-List-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/ETWR-List/total?label=downloads)
 
 ![ETWR List](images/etwr-list.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`ETWR-List-Quick.exe`](download/ETWR-List-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`ETWR-List-Quick.exe`](https://github.com/pmlgdfp/ETWR-List/releases/latest/download/ETWR-List-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope: já está ligado.
 3. A janela aparece no radar. Escreve `.LFRETWR` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
 
@@ -33,14 +35,14 @@ A **ETWR List** junta os voos que vão entrar no teu setor, com a hora e o níve
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/ETWR-List/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`ETWR-List-Quick.exe`](download/ETWR-List-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`ETWR-List-Setup.exe`](download/ETWR-List-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`ETWR-List.zip`](download/ETWR-List.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
-| [`ETWR-List.dll`](download/ETWR-List.dll?raw=true) | Só o plugin. |
+| [`ETWR-List-Quick.exe`](https://github.com/pmlgdfp/ETWR-List/releases/latest/download/ETWR-List-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`ETWR-List-Setup.exe`](https://github.com/pmlgdfp/ETWR-List/releases/latest/download/ETWR-List-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`ETWR-List.zip`](https://github.com/pmlgdfp/ETWR-List/releases/latest/download/ETWR-List.zip) | O plugin, este manual e as licenças, para copiar à mão. |
+| [`ETWR-List.dll`](https://github.com/pmlgdfp/ETWR-List/releases/latest/download/ETWR-List.dll) | Só o plugin. |
 
 ### Rápido
 
