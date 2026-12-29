@@ -103,7 +103,7 @@ Só no modo normal e à mão. O rápido já faz isto.
 | **C/S** | Indicativo. |
 | **ETN** | Hora prevista de entrada. |
 | **PEL** | Nível planeado de entrada, com o triângulo a dizer por onde entra. |
-| **SID / DRWY** | Saída e pista. |
+| **SID / DRWY** | Saída (ou **RWY HDG**) e pista. |
 | **ATYP** | Tipo de avião. |
 | **RFL** | Nível pedido. |
 | **ASSR** | Squawk atribuído. |

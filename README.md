@@ -103,7 +103,7 @@ Only for the normal way and by hand. The quick way already does this.
 | **C/S** | Callsign. |
 | **ETN** | Estimated time of entry. |
 | **PEL** | Planned entry level, with the triangle telling from where it enters. |
-| **SID / DRWY** | Departure and runway. |
+| **SID / DRWY** | Departure (or **RWY HDG**) and runway. |
 | **ATYP** | Aircraft type. |
 | **RFL** | Requested level. |
 | **ASSR** | Assigned squawk. |
